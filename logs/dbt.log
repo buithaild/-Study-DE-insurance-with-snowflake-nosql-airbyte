@@ -1,0 +1,32 @@
+[0m05:55:39.487224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002239D226110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002239CF96AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002239CF96C50>]}
+
+
+============================== 05:55:39.492417 | 6fc0be38-6670-42fb-bd33-28bf80e6647c ==============================
+[0m05:55:39.492417 [info ] [MainThread]: Running with dbt=1.11.10
+[0m05:55:39.492417 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\buiva\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init ins_dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m05:55:39.523049 [debug] [MainThread]: Starter project path: D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\.venv\Lib\site-packages\dbt\include\starter_project
+[0m05:55:39.588791 [info ] [MainThread]: 
+Your new dbt project "ins_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m05:55:39.589789 [info ] [MainThread]: Setting up your profile.
+[0m05:55:46.201600 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m05:55:46.202597 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m05:55:46.202597 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m06:01:04.950636 [info ] [MainThread]: Profile ins_dbt written to C:\Users\buiva\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m06:01:04.952137 [debug] [MainThread]: Command `dbt init` succeeded at 06:01:04.952137 after 325.67 seconds
+[0m06:01:04.952641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002239CE91F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002239BB14150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002239D1FB010>]}
+[0m06:01:04.953650 [debug] [MainThread]: Flushing usage events
+[0m06:01:06.374706 [debug] [MainThread]: An error was encountered while trying to flush usage events

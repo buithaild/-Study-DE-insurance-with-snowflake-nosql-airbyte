@@ -1,0 +1,192 @@
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline>dbt init ins_dbt
+22:55:39  Running with dbt=1.11.10
+22:55:39  
+Your new dbt project "ins_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+22:55:39  Setting up your profile.
+Which database would you like to use?
+[1] snowflake
+
+(Don't see the one you want? https://docs.getdbt.com/docs/available-adapters)
+
+Enter a number: 1
+account (https://<this_value>.snowflakecomputing.com): mt48945.ap-southeast-7.aws
+user (dev username): thaibui
+[1] password
+[2] keypair
+[3] sso
+Desired authentication type option (enter a number): 1
+password (dev password): 
+role (dev role): accountadmin
+warehouse (warehouse name): compute_wh
+database (default database that dbt will build objects in): insurance
+schema (default schema that dbt will build objects in): analytics
+threads (1 or more) [1]: 1
+23:01:04  Profile ins_dbt written to C:\Users\buiva\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline>cd ins_dbt
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:31:57  Running with dbt=1.11.10
+23:31:59  Registered adapter: snowflake=1.11.5
+23:31:59  Unable to do partial parsing because saved manifest not found. Starting full parse.
+23:31:59  [WARNING][CustomTopLevelKeyDeprecation]: Deprecated functionality
+Unexpected top-level key source2 in file `models\source.yml`
+23:32:02  Encountered an error:
+Compilation Error
+  Model 'model.ins_dbt.stg_claim' (models\stg_claim.sql) depends on a source named 'snowflake.CLAIMS' which was not found
+23:32:02  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- CustomTopLevelKeyDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:33:09  Running with dbt=1.11.10
+23:33:10  Registered adapter: snowflake=1.11.5
+23:33:11  Unable to do partial parsing because saved manifest not found. Starting full parse.
+23:33:11  [WARNING][CustomTopLevelKeyDeprecation]: Deprecated functionality
+Unexpected top-level key source2 in file `models\source.yml`
+23:33:12  Encountered an error:
+Compilation Error
+  Model 'model.ins_dbt.stg_claim' (models\stg_claim.sql) depends on a source named 'snowflake.CLAIMS' which was not found
+23:33:12  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- CustomTopLevelKeyDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:34:36  Running with dbt=1.11.10
+23:34:37  Registered adapter: snowflake=1.11.5
+23:34:37  Unable to do partial parsing because saved manifest not found. Starting full parse.
+23:34:37  [WARNING][CustomTopLevelKeyDeprecation]: Deprecated functionality
+Unexpected top-level key source2 in file `models\source.yml`
+23:34:39  Encountered an error:
+Compilation Error
+  Model 'model.ins_dbt.stg_claim' (models\stg_claim.sql) depends on a source named 'snowflake.CLAIMS' which was not found
+23:34:39  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- CustomTopLevelKeyDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:37:04  Running with dbt=1.11.10
+23:37:05  Registered adapter: snowflake=1.11.5
+23:37:05  Unable to do partial parsing because saved manifest not found. Starting full parse.
+23:37:06  [WARNING][CustomTopLevelKeyDeprecation]: Deprecated functionality
+Unexpected top-level key source2 in file `models\source.yml`
+23:37:07  Encountered an error:
+Compilation Error
+  Model 'model.ins_dbt.stg_claim' (models\stg_claim.sql) depends on a source named 'snowflake.CLAIMS' which was not found
+23:37:07  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- CustomTopLevelKeyDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:38:59  Running with dbt=1.11.10
+23:39:00  Registered adapter: snowflake=1.11.5
+23:39:01  Unable to do partial parsing because saved manifest not found. Starting full parse.
+23:39:03  Encountered an error:
+Compilation Error
+  Model 'model.ins_dbt.claims_summary' (models\claims_summary.sql) depends on a node named 'stg_claims' which was not found
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:40:34  Running with dbt=1.11.10
+23:40:35  Registered adapter: snowflake=1.11.5
+23:40:35  Unable to do partial parsing because saved manifest not found. Starting full parse.
+23:40:37  Found 4 models, 4 data tests, 1 source, 528 macros
+23:40:37  
+23:40:37  Concurrency: 1 threads (target='dev')
+23:40:37  
+23:40:42  1 of 4 START sql table model analytics.my_first_dbt_model ...................... [RUN]
+23:40:43  1 of 4 OK created sql table model analytics.my_first_dbt_model ................. [SUCCESS 2 in 1.20s]
+23:40:43  2 of 4 START sql view model analytics.stg_claims ............................... [RUN]
+23:40:44  2 of 4 OK created sql view model analytics.stg_claims .......................... [SUCCESS 1 in 0.19s]
+23:40:44  3 of 4 START sql view model analytics.my_second_dbt_model ...................... [RUN]
+23:40:44  3 of 4 OK created sql view model analytics.my_second_dbt_model ................. [SUCCESS 1 in 0.17s]
+23:40:44  4 of 4 START sql view model analytics.claims_summary ........................... [RUN]
+23:40:44  4 of 4 ERROR creating sql view model analytics.claims_summary .................. [ERROR in 0.11s]
+23:40:44  
+23:40:44  Finished running 1 table model, 3 view models in 0 hours 0 minutes and 6.96 seconds (6.96s).
+23:40:44  
+23:40:44  Completed with 1 error, 0 partial successes, and 0 warnings:
+23:40:44  
+23:40:44  Failure in model claims_summary (models\claims_summary.sql)
+23:40:44    Database Error in model claims_summary (models\claims_summary.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 15 at position 6 unexpected '1'.
+  compiled code at target\run\ins_dbt\models\claims_summary.sql
+23:40:44  
+23:40:44    compiled code at target\compiled\ins_dbt\models\claims_summary.sql
+23:40:44  
+23:40:44  Done. PASS=3 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=4
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:41:17  Running with dbt=1.11.10
+23:41:18  Registered adapter: snowflake=1.11.5
+23:41:20  Found 4 models, 4 data tests, 1 source, 528 macros
+23:41:20  
+23:41:20  Concurrency: 1 threads (target='dev')
+23:41:20  
+23:41:21  1 of 4 START sql table model analytics.my_first_dbt_model ...................... [RUN]
+23:41:22  1 of 4 OK created sql table model analytics.my_first_dbt_model ................. [SUCCESS 2 in 0.98s]
+23:41:22  2 of 4 START sql view model analytics.stg_claims ............................... [RUN]
+23:41:22  2 of 4 OK created sql view model analytics.stg_claims .......................... [SUCCESS 1 in 0.18s]
+23:41:22  3 of 4 START sql view model analytics.my_second_dbt_model ...................... [RUN]
+23:41:22  3 of 4 OK created sql view model analytics.my_second_dbt_model ................. [SUCCESS 1 in 0.14s]
+23:41:22  4 of 4 START sql view model analytics.claims_summary ........................... [RUN]
+23:41:23  4 of 4 OK created sql view model analytics.claims_summary ...................... [SUCCESS 1 in 0.18s]
+23:41:23  
+23:41:23  Finished running 1 table model, 3 view models in 0 hours 0 minutes and 3.24 seconds (3.24s).
+23:41:23  
+23:41:23  Completed successfully
+23:41:23  
+23:41:23  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=4
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>dbt run
+23:42:28  Running with dbt=1.11.10
+23:42:29  Registered adapter: snowflake=1.11.5
+23:42:30  [WARNING]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.ins_dbt.example
+23:42:30  Found 2 models, 1 source, 528 macros
+23:42:30  
+23:42:30  Concurrency: 1 threads (target='dev')
+23:42:30  
+23:42:31  1 of 2 START sql view model analytics.stg_claims ............................... [RUN]
+23:42:32  1 of 2 OK created sql view model analytics.stg_claims .......................... [SUCCESS 1 in 0.42s]
+23:42:32  2 of 2 START sql view model analytics.claims_summary ........................... [RUN]
+23:42:32  2 of 2 OK created sql view model analytics.claims_summary ...................... [SUCCESS 1 in 0.17s]
+23:42:32  
+23:42:32  Finished running 2 view models in 0 hours 0 minutes and 2.04 seconds (2.04s).
+23:42:32  
+23:42:32  Completed successfully
+23:42:32  
+23:42:32  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+
+(.venv) D:\DE-PROJECT\Jay-DE-Issurance-with-snowflake-dbt\study\insurance-nosql-pipeline\ins_dbt>
